@@ -1,0 +1,8 @@
+![](https://github.com/iliasallali/5BIN-KerstOpdracht/blob/master/gerechten%20lijntekening.png)
+![](https://github.com/iliasallali/5BIN-KerstOpdracht/blob/master/gerechten%20pagina.png)
+ik wou dat mijn "gerechten pagina" een overzichtelijke pagina was zonder al te veel te zoeken van waar dat alles staat en hoeveel het kost. de tekst die ik hier heb gebruikt komen net zoals de hoofdpagina van "https://nl.lipsum.com/" of van de template zelf behalve bij de tussentitels zal je namen van gerechten zien staan. ik heb veel titels die altijd terug zullen komen in website namelijk :"Zafraan bistro ,antwerpen, home , gerechten , voorbereiding , sociale media , betaalmethode , adres ,openingsuren en contact". zoals ik aankaartte heb ik zelf ook titels gemaakt zoals namelijk:"onze gerechten ,tagatellie , witwas , chicken wings, mojito en Blueberry Pancakes. ik heb ook voor alle paginas de lettertype gewijzigd en voor de gerechten ook de letterbreedte en hoe dicht ze bij elkaar staan. 
+ik wou de website een grote en brede look geven in vergelijking met de template. daarom heb ik dus weinig padding en margin gebruikt voor dat stukje
+ de footer (zie wiki: hoofdpagina)
+ik wou dat de mobile versie gebruiksvriendelijk en ongeveer dezelfde lay-out en look had als de desktop versie. door bijvoorbeeld de foto eerst te laten verschijnen. de foto's zijn namelijk zelf gemaakt , bewerkt en bijgesneden.
+er zitten geen effecten op de mobile versie. 
+de mobile versie van de website is precies hoe ik dit wou.
